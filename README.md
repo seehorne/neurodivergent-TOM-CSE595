@@ -28,9 +28,9 @@ A link to the Miro board where our qualitative analysis was performed can be fou
 ## dataset
 Here, you will find a dataset in excel format, containing anonymized versions of all user contributed conversations, the model used in the conversation, user description of what they were trying to communicate, user description of the misunderstanding, user classification of this misunderstanding according to the TOMBench labels, and whether the user is autistic (boolean value).
 
-There are three files here, `combined_dataset`, `allistic_dataset`, and `autistic_dataset`. All have the fields listed above, though only the combined dataset has the autistic label, because in the separated datasets, this information would be redundant. Additionally, since both autistic and allistic data contributors used respondent IDs increasing from 1, in the combined dataset, these are revised to A\# for autistic contributors and B/# for allistic (baseline) contributors. 
+There are three files here, `combined_dataset`, `allistic_dataset`, and `autistic_dataset`. All have the fields listed above, though only the combined dataset has the autistic label, because in the separated datasets, this information would be redundant. 
 
-Both datasets have gaps in respondent IDs (e.g. jumping from 1 to 3 in the autistic dataset and from 3 to 5 in the allistic dataset). This is a result of individuals agreeing to contribute and being assigned a responder ID, but not ultimately contributing data. 
+Additionally, since both autistic and allistic data contributors used respondent IDs increasing from 1, in the combined dataset, these are revised to A\# for autistic contributors and B/# for allistic (baseline) contributors. Both datasets have gaps in respondent IDs (e.g. jumping from 1 to 3 in the autistic dataset and from 3 to 5 in the allistic dataset). This is a result of individuals agreeing to contribute and being assigned a responder ID, but not ultimately contributing data. 
 
 ## participant_forms
 Here, you will find the consent forms and data collection forms provided to both autistic and non-autistic data contributors.
