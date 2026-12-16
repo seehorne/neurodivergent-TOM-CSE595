@@ -1,7 +1,7 @@
 # neurodivergent-TOM-CSE595
 Codebase for CSE595 Final Project, University of Michigan F'26
 
-This codebase is subdivided into two folders, `analysis_scripts` and `participant_forms`.
+This codebase is subdivided into three subdirectories, `analysis_scripts`, `dataset` and `participant_forms`.
 
 ## analysis_scripts
 Here, you will find the scripts used to assess LLM understanding of user mental states. 
@@ -19,7 +19,14 @@ We have scripts available for 6 models/model families
 
 All scripts contain instructions on how they should be run.
 
-We also provide the scripts used for our overall quantitative analysis. These can be found in the subdirectory `quantitative_analysis`.
+We also provide the scripts/boards used for our overall quantitative and qualitative analyses. 
+
+The scripts for our quantitative analysis can be found in the sub-subdirectory `quantitative_analysis`.
+
+A link to the Miro board where our qualitative analysis was performed can be found in the sub-subdirectory `qualitative_analysis`.
+
+## dataset
+Here, you will find a dataset in json format, containing anonymized versions of all user contributed conversations, the model used in the conversation, user description of what they were trying to communicate, user description of the misunderstanding, user classification of this misunderstanding according to the TOMBench labels, and whether the user is autistic or non-autistic.
 
 ## participant_forms
 Here, you will find the consent forms and data collection forms provided to both autistic and non-autistic data contributors.
