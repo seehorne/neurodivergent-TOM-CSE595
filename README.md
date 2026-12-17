@@ -12,10 +12,10 @@ We have scripts available for 6 models/model families
 
 - OpenAI (GPT 6.2-sol)
 - Anthropic (Claude Opus 5.5)
-- Google Gemini (TODO)
-- Alibaba Qwen (TODO)
-- Google Gemma (TODO)
-- Meta Llama (Llama 3.1 TODO-paramsize)
+- Google Gemini (Gemini 4 Argon)
+- Alibaba Qwen (Qwen3.5-9B)
+- Google Gemma (gemma-4-12B-it)
+- Meta Llama (Llama-3.1-8B-Instruct)
 
 All scripts contain instructions on how they should be run.
 
