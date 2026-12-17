@@ -23,7 +23,6 @@ Dependencies are declared inline (PEP 723) so uv builds an isolated env for this
 separate from the repo's pyproject (which pins transformers<5).
 
 Usage:
-    ./run_all_595_eval.sh 595_formatted_responses.csv            # all three families
     uv run --script 595_eval_opensource.py --family llama --input 595_formatted_responses.csv
 """
 import argparse
