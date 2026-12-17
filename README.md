@@ -26,7 +26,7 @@ The scripts for our quantitative analysis can be found in the sub-subdirectory `
 A link to the Miro board where our qualitative analysis was performed can be found in the sub-subdirectory `qualitative_analysis`.
 
 ## dataset
-Here, you will find a dataset in excel format, containing anonymized versions of all user contributed conversations, the model used in the conversation, user description of what they were trying to communicate, user description of the misunderstanding, user classification of this misunderstanding according to the TOMBench labels, and whether the user is autistic (boolean value).
+Here, you will find a dataset in both excel and csv formats, containing anonymized versions of all user contributed conversations, the model used in the conversation, user description of what they were trying to communicate, user description of the misunderstanding, user classification of this misunderstanding according to the TOMBench labels, and whether the user is autistic (boolean value).
 
 There are three files here, `combined_dataset`, `allistic_dataset`, and `autistic_dataset`. All have the fields listed above, though only the combined dataset has the autistic label, because in the separated datasets, this information would be redundant. 
 
